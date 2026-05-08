@@ -1,6 +1,6 @@
 # skills
 
-Three Claude / Codex skills I use every day. Agent-agnostic Markdown — drop them into any harness that supports skills.
+Claude / Codex skills I use often. Agent-agnostic Markdown — drop them into any harness that supports skills.
 
 ## Quickstart
 
