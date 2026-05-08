@@ -1,0 +1,8 @@
+{
+  "name": "apaunchev-skills",
+  "skills": [
+    "./skills/commit-message",
+    "./skills/prep-pr",
+    "./skills/quadratic-hunter"
+  ]
+}
