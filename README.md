@@ -35,6 +35,13 @@ Static, ripgrep-based audit for accidental O(n²) hotspots in JS/TS/JSX/TSX code
 - **Trigger:** "find slow code", "find quadratic complexity", "audit performance", "find n^2".
 - **Scope:** JS/TS only. Skips bounded inputs and dead code.
 
+### [frontend-modernization-audit](skills/frontend-modernization-audit/SKILL.md)
+
+Audits a project's frontend — dependencies, build tooling, framework patterns, styling — and produces a prioritized modernization roadmap. Parallelizes the investigation across subagents and works for any codebase, from badly outdated to already current. Produces a plan, not code changes.
+
+- **Trigger:** "modernize this project", "audit the frontend", "what should we upgrade", "clean up dependencies".
+- **Output:** a prioritized, actionable modernization plan delivered as an HTML file.
+
 ## Prerequisites
 
 - `git` — all three skills.
