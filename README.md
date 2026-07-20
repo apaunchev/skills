@@ -44,9 +44,10 @@ Audits a project's frontend — dependencies, build tooling, framework patterns,
 
 ## Prerequisites
 
-- `git` — all three skills.
+- `git` — `commit-message`, `prep-pr`, `quadratic-hunter`.
 - `gh` CLI — `prep-pr` uses it to detect the default branch.
 - `rg` (ripgrep) — recommended for `quadratic-hunter`. `grep` works as a fallback but the recipes are less precise.
+- No extra tooling for `frontend-modernization-audit` — it reads your project's config and code directly.
 
 ## Manual install
 
@@ -56,12 +57,12 @@ If you'd rather not use `skills.sh`, clone the repo and symlink each skill into 
 git clone https://github.com/apaunchev/skills.git ~/repos/skills
 
 # Claude Code
-for s in commit-message prep-pr quadratic-hunter; do
+for s in commit-message prep-pr quadratic-hunter frontend-modernization-audit; do
   ln -s ~/repos/skills/skills/$s ~/.claude/skills/$s
 done
 
 # Codex (or any other agent that reads from a user skills dir, adjust the path)
-for s in commit-message prep-pr quadratic-hunter; do
+for s in commit-message prep-pr quadratic-hunter frontend-modernization-audit; do
   ln -s ~/repos/skills/skills/$s ~/.codex/skills/$s
 done
 ```
